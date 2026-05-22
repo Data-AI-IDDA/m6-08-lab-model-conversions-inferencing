@@ -1,0 +1,20 @@
+# Dataset / downloaded data
+data/
+
+# Local PyTorch checkpoint used only to create ONNX
+flowers102_resnet18.pth
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter cache
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Optional local backups
+backup/
+*Copy*.ipynb
